@@ -1,6 +1,6 @@
 # NEU Vision & Dexterous Hand Team
 
-**项目**：视觉驱动虚拟手引导的灵巧机械手操控系统
+**项目**：视觉驱动虚拟手引导的灵巧机械手操控系统  
 **类型**：大学生创新创业训练计划项目  
 **所属**：东北大学（Northeastern University）
 
